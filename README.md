@@ -56,6 +56,26 @@ Power BI Dashboard Pages
 5. Healthcare Infrastructure & Hospital Capacity
 6. Consolidated Healthcare Insights
 
+Power BI Dashboard Previews
+
+ 1. Executive Overview
+![Executive Overview](Dashboard_Screenshots/Page%20-1%20Executive%20Overview.png)
+
+ 2. Pandemic & Regional Analysis
+![Pandemic Analysis](Dashboard_Screenshots/Page-2%20Pandemic%20%26%20Regional%20Analysis.png)
+
+3. Vaccination & Testing Analysis
+![Vaccination Analysis](Dashboard_Screenshots/Page-3%20Vaccination%20%26%20Testing%20Analysis.png)
+
+4. Mortality & Demographic Analysis
+![Mortality Analysis](Dashboard_Screenshots/Page%20-4%20Mortality%20%26%20Demographic%20Analysis.png)
+
+5. Healthcare Infrastructure & Hospital Capacity
+![Healthcare Infrastructure](Dashboard_Screenshots/Page-5%20Healthcare%20Infrastructure%20%26%20Hospital%20Capacity.png)
+
+6. Consolidated Healthcare Insights
+![Consolidated Insights](Dashboard_Screenshots/Page-6%20Consolidated%20Healthcare%20Insights.png)
+
 Key Findings
 
 Based on the project datasets:
