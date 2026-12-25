@@ -1,0 +1,12 @@
+Table,CSV Rows,MySQL Rows,Status
+national_daily_overview,1036,1036,Matched
+state_summary,36,36,Matched
+state_daily_cases,37296,37296,Matched
+vaccination_monthly_by_state,828,828,Matched
+mortality_recovery_monthly,1224,1224,Matched
+testing_weekly_by_state,5364,5364,Matched
+spike_detection_daily_state,37296,37296,Matched
+healthcare_infrastructure,36,36,Matched
+age_demographics_by_state,144,144,Matched
+hospital_admissions_daily_state,37296,37296,Matched
+gender_demographics_by_state,108,108,Matched

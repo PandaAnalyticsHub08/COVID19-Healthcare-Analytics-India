@@ -1,0 +1,12 @@
+Dataset,Rows,Original Columns,Transformed Columns,New Columns,Missing Values
+01_national_daily_overview,1036,13,22,9,0
+02_state_summary,36,17,20,3,0
+03_state_daily_cases,37296,12,21,9,9032
+04_vaccination_monthly_by_state,828,11,18,7,0
+05_mortality_recovery_monthly,1224,9,15,6,118
+06_testing_weekly_by_state,5364,9,17,8,0
+07_spike_detection_daily_state,37296,8,16,8,2435
+08_healthcare_infrastructure,36,14,18,4,0
+09_age_demographics_by_state,144,12,16,4,0
+10_hospital_admissions_daily_state,37296,11,21,10,21330
+11_gender_demographics_by_state,108,9,13,4,0

@@ -1,0 +1,12 @@
+Dataset,Original Rows,Cleaned Rows,Rows Removed,Missing Before,Missing After,Duplicate Rows
+01_national_daily_overview,1036,1036,0,0,0,0
+02_state_summary,36,36,0,0,0,0
+03_state_daily_cases,37296,37296,0,0,0,0
+04_vaccination_monthly_by_state,828,828,0,0,0,0
+05_mortality_recovery_monthly,1224,1224,0,0,0,0
+06_testing_weekly_by_state,5364,5364,0,0,0,0
+07_spike_detection_daily_state,37296,37296,0,1931,1931,0
+08_healthcare_infrastructure,36,36,0,0,0,0
+09_age_demographics_by_state,144,144,0,0,0,0
+10_hospital_admissions_daily_state,37296,37296,0,0,0,0
+11_gender_demographics_by_state,108,108,0,0,0,0
